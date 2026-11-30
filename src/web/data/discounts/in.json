@@ -1,5 +1,25 @@
 [
   {
+    "trackId": 1481853033,
+    "region": "in",
+    "timestamp": 1796042156919,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "₹ 9,900",
+        "to": "₹ 7,900",
+        "range": "[₹ 7,900 ~ ₹ 9,900]"
+      }
+    ],
+    "price": 7900,
+    "formattedPrice": "₹ 7,900",
+    "currency": "INR",
+    "trackViewUrl": "https://apps.apple.com/in/app/id1481853033",
+    "trackName": "Strongbox Pro",
+    "firstRecordedAt": 1794964538779
+  },
+  {
     "trackId": 1490607195,
     "region": "in",
     "timestamp": 1795794406246,

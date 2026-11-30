@@ -1,5 +1,25 @@
 [
   {
+    "trackId": 1481853033,
+    "region": "cn",
+    "timestamp": 1796042156919,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "¥698.00",
+        "to": "¥558.00",
+        "range": "[¥329.00 ~ ¥898.00]"
+      }
+    ],
+    "price": 558,
+    "formattedPrice": "¥558.00",
+    "currency": "CNY",
+    "trackViewUrl": "https://apps.apple.com/cn/app/id1481853033",
+    "trackName": "Strongbox Pro",
+    "firstRecordedAt": 1742264150416
+  },
+  {
     "trackId": 1490607195,
     "region": "cn",
     "timestamp": 1795794406246,

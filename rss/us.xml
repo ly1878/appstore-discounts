@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://github.com/appstore-discounts/appstore-discounts/rss/us.xml</id>
     <title>App Store Discounts（US）</title>
-    <updated>2026-11-26T20:41:15.618Z</updated>
+    <updated>2026-11-30T12:36:12.753Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>Eyelly wu</name>
@@ -20,7 +20,7 @@ feedId:157008699750812672+userId:73658201673997312</subtitle>
         <title type="html"><![CDATA[🎉 Welcome to subscribe to App Store Discounts]]></title>
         <id>welcomeus</id>
         <link href="https://github.com/appstore-discounts/appstore-discounts"/>
-        <updated>2026-11-26T20:41:15.618Z</updated>
+        <updated>2026-11-30T12:36:12.754Z</updated>
         <summary type="html"><![CDATA[Thank you for subscribing to our RSS feed. We are a community-driven project dedicated to bringing the latest App Store discount information to users worldwide. Our goal is to ensure that every user can stay up-to-date with the promotional activities of their favorite apps, whether it's price reductions on the apps themselves or limited-time promotions for in-app purchases. We will cover them all for you!]]></summary>
         <content type="html"><![CDATA[<p>Thank you for subscribing to our RSS feed. We are a community-driven project dedicated to bringing the latest App Store discount information to users worldwide. Our goal is to ensure that every user can stay up-to-date with the promotional activities of their favorite apps, whether it's price reductions on the apps themselves or limited-time promotions for in-app purchases. We will cover them all for you!</p><h1>About our RSS feed</h1><ul>
   <li>Focused on delivering App Store app discount information</li><li>Whenever an app's price drops or in-app purchases go on sale, we will promptly send you a notification</li><li>Each app's discount information is presented in a separate feed</li><li>The RSS feed is completely open-source, allowing you to view, contribute, and add your favorite apps at any time</li>
@@ -28,9 +28,9 @@ feedId:157008699750812672+userId:73658201673997312</subtitle>
     </entry>
     <entry>
         <title type="html"><![CDATA[Statistical Data Report]]></title>
-        <id>rankingusThu, 26 Nov 2026 20:41:15 GMT</id>
+        <id>rankingusMon, 30 Nov 2026 12:36:12 GMT</id>
         <link href="https://github.com/appstore-discounts/appstore-discounts"/>
-        <updated>2026-11-26T20:41:15.619Z</updated>
+        <updated>2026-11-30T12:36:12.754Z</updated>
         <summary type="html"><![CDATA[Latest Statistics Data Report]]></summary>
         <content type="html"><![CDATA[<h2>Country or Region Tracked</h2><ol>
   <li>Mainland China(CN)</li><li>
@@ -144,6 +144,23 @@ feedId:157008699750812672+userId:73658201673997312</subtitle>
         <b>3</b>
       </td>
       <td>
+        <a href="https://appstore-discounts.eyelly.me/us/1481853033?lang=en">Strongbox Pro</a>
+      </td>
+      <td>
+        <ul>
+          <li>
+            <span>Total Times</span>：<b>1</b>
+          </li><li>
+            <span>Price</span>：<b>1</b>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>4</b>
+      </td>
+      <td>
         <a href="https://appstore-discounts.eyelly.me/us/1490607195?lang=en">AppRaven: Apps Gone Free</a>
       </td>
       <td>
@@ -194,71 +211,76 @@ feedId:157008699750812672+userId:73658201673997312</subtitle>
 </table>]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[AppRaven: Apps Gone Free]]></title>
-        <id>AppRaven: Apps Gone Free-us-1795725657669</id>
-        <link href="https://appstore-discounts.eyelly.me/us/1490607195?lang=en"/>
-        <updated>2026-11-26T20:40:57.669Z</updated>
-        <summary type="html"><![CDATA[AppRaven Lifetime: $29.99 → $14.99]]></summary>
-        <content type="html"><![CDATA[<a href="https://appstore-discounts.eyelly.me/us/1490607195?lang=en">
-  <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ae/a9/c7/aea9c786-fe0b-6cdc-11a5-a7bbef37a637/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/60x60bb.jpg" />
-</a><h2>Discount Information</h2><h3>In-App Purchases</h3><ul>
-  <li>
-    <strong>AppRaven Lifetime：</strong><span>$29.99</span> → <b>
-  <strong>$14.99</strong>
-</b><span>[$14.99 ~ $29.99]</span>
-  </li>
-</ul><h2>All Price Information</h2><p>
-  Price：<b>Free</b>
+        <title type="html"><![CDATA[Strongbox Pro]]></title>
+        <id>Strongbox Pro-us-1796042156919</id>
+        <link href="https://appstore-discounts.eyelly.me/us/1481853033?lang=en"/>
+        <updated>2026-11-30T12:35:56.919Z</updated>
+        <summary type="html"><![CDATA[Price: $99.99 → $79.99]]></summary>
+        <content type="html"><![CDATA[<a href="https://appstore-discounts.eyelly.me/us/1481853033?lang=en">
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/1f/2d/a31f2d5f-133b-4b21-c6bc-1e62ddf5dba7/strongboxiconpro-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/60x60bb.jpg" />
+</a><h2>
+  Discount Information（Price：<span>$99.99</span> → <b>
+  <strong>$79.99</strong>
+</b><span>[$74.99 ~ $124.99]</span>）
+</h2><h2>All Price Information</h2><p>
+  Price：<b>$79.99</b>
 </p><h3>In-App Purchases</h3><ul>
   <li>
-    Monthly Supporter：<b>$1.99</b>
+    Little Tip：<b>$4.99</b>
   </li><li>
-    Yearly Supporter：<b>$11.99</b>
+    Annual Tip：<b>$19.99</b>
   </li><li>
-    AppRaven Lifetime：<b>$14.99</b>
+    Medium Tip：<b>$19.99</b>
   </li><li>
-    Nice Tip：<b>$0.99</b>
+    Monthly Tip：<b>$2.99</b>
   </li><li>
-    Amazing Tip：<b>$2.99</b>
+    Small Tip：<b>$9.99</b>
   </li><li>
-    Enormous Tip：<b>$9.99</b>
+    Huge Tip：<b>$199.99</b>
   </li><li>
-    Fearless Tip：<b>$19.99</b>
-  </li><li>
-    Generous Tip：<b>$4.99</b>
+    Large Tip：<b>$99.99</b>
   </li>
 </ul><h2>Application Description</h2><p>
-  AppRaven allows you to get paid apps for free! It shows you a daily updated list of apps that are currently available at discounted price, so you will never miss nice app deals ever again!
+  Strongbox Pro is available here for outright and upfront purchase instead of via an In-App Purchase upgrade. This version of Strongbox is identical to the much loved Strongbox application with all the Pro features and the same regular update schedule.
 
-AppRaven has over a million downloads and 150k users. It contains thousands of interesting app collections and honest user reviews. Discover the best apps, connect with people who share the same interests and recommend your favorite apps to each other. Make a wish list and AppRaven will notify you whenever the apps you want the most go on discount.
+Strongbox is an application for keeping all your passwords safely stored and protected by one master password. Supporting the open source Password Safe and KeePass formats. 
 
-Get AppRaven now and enjoy thousands of paid apps for free!
+*** Supports Family Sharing ***
 
-AppRaven’s unique features:
+*** Features ***
+- Face ID/Touch ID Unlock for the ultimate in convenience, security and speed.
 
-Discover New Apps
+- PIN Code Unlock with a Duress PIN option for those tricky situations.
 
-• Check daily updated charts to get an overview of the most popular apps around you.
-• Browse collections of apps created by other users and create your own.
-• Sort apps by the categories that interest you the most.
-• Watch your favourite sellers and get notified whenever they have a new release.
-• Be the first to see newly released apps and the latest updates.
+- Passkey support - The latest, most convenient and most secure authentication method (passkeys).
 
-Save Money
+- YubiKey protection - secure your databases with a hardware token.
 
-• Check daily which apps are on sale to save time and money.
-• Add games to your wish list directly from within the App Store using the share extension and get notified whenever they are on sale or updated.
-• Track apps to see the history of price changes and updates.
-• Get many paid games for free every day.
+- Secure - protected by time tested military grade cryptography.
 
-Join the Community
+- Private - Isolated In-App attachments viewer for your sensitive documents, photos & videos.
 
-• Find people who love the same apps as you and share them together.
-• Connect with friends and give recommendations to each other.
-• Rate and comment on apps and sellers - your opinions matter.
-• Reply to other users and give them an advice.
+- Audit your passwords - Automatically check your database for weak passwords including a 'Have I Been Pwned?' check.
 
-What are you waiting for? Get AppRaven now and join the community!
-</p><h2>Application Screenshot</h2><h3>iPhone</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple114/v4/3a/6b/63/3a6b63ea-81f9-93c8-9315-d8472490012e/pr_source.jpg/392x696bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple114/v4/62/3a/86/623a863c-51ad-9b1a-56f8-a8cc46ab8c39/pr_source.jpg/392x696bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple114/v4/f0/73/b3/f073b38b-8597-3891-3742-c72cc913fec6/pr_source.jpg/392x696bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/d4/37/d6/d437d64d-aa21-a896-34d5-dff95b3b666b/pr_source.jpg/392x696bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple114/v4/98/39/4d/98394da7-ba85-aef2-7d61-3cf961ae8677/pr_source.jpg/392x696bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/04/24/4d/04244d15-a3e4-c958-8dd8-87cc02c0d25f/pr_source.jpg/392x696bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/e3/b4/15/e3b41523-85b3-ad69-a585-9cce55c36516/pr_source.jpg/392x696bb.jpg" /><h3>iPad</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource114/v4/02/2c/0e/022c0e96-4083-6371-22c8-bcba0ed1c474/b99341c0-8270-43d7-9fca-19f0d0f70023_DiscoverNewApps-iPad.png/576x768bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource114/v4/a6/85/1d/a6851de1-5ab0-5d7e-5da3-48a059bbca7e/6c6a5b8c-a754-4160-baaf-8d2698548781_SaveMoney-iPad.png/576x768bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/12/15/2b/12152bc2-7f68-d4da-06a1-74532c8252db/862c5810-d56c-49a8-944b-d99b9cc03ba6_RateComment-iPad.png/576x768bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/71/94/02/7194022a-1172-468a-1344-34e792817035/b3a75ae6-e0f9-4d59-bad0-c2cf1b144ad7_TrackYourApps-iPad.png/576x768bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource114/v4/71/88/56/71885691-9f79-4e29-0bfa-cc38f746798c/9e16beaf-fc84-45d8-af82-7f694ca6038a_CreateCollections-iPad.png/576x768bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/21/ea/71/21ea712f-21a5-5412-a59f-8fdfa49d3e4a/26586f77-b864-4871-af5b-fd71dd9a5ea2_JoinCommunity-iPad.png/576x768bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/fc/d0/21/fcd02179-de77-e71e-9b86-a32c208022db/debd79ac-bcb2-4f3a-a67a-66bcebbff729_GetNotified-iPad.png/576x768bb.png" />]]></content>
+- Cloud Support, so you can access your cloud safes using iCloud, Dropbox, OneDrive, Google Drive, WebDAV or SFTP even when offline. Use the built in Files app for many other storage options or store them securely only on your local device. You choose your storage.
+
+- Search your entire set of passwords and secrets instantly and powerfully, with deep search. Autocomplete new entries, and auto generate secure passwords. 
+
+- Compatible - Import/Export by Files app, Email, CSV, iTunes File Sharing or use cloud storage.
+
+- Standards compliant - using the time tested Password Safe and KeePass formats so you can import any existing password safe you have.
+
+- Features galore 
+   - Incredibly configurable password generation including Diceware (XKCD) & regular passwords.
+   - Timed Auto Clear Clipboard.
+   - Entry History.
+   - KeePass Field References, Tags, Custom Icon & FavIcons (including automatic search & download).
+   - Two Factor Authentication codes (TOTP) - QR Code, Steam & Manual.
+
+---------------------------------------------------------------------
+• Payment will be charged to iTunes Account at confirmation of purchase
+• Strongbox Privacy Policy may be found here: https://strongboxsafe.com/privacy-policy/
+• Strongbox Terms of Use may be found here: https://strongboxsafe.com/terms/
+</p><h2>Application Screenshot</h2><h3>iPhone</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f8/ec/ca/f8ecca32-07b9-15ea-6a35-a745e99bef1e/pr_source.png/392x696bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/19/e6/dd/19e6dd17-479d-6981-d740-522a79e88a3c/pr_source.png/392x696bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2a/cd/a7/2acda7ad-bc99-54ff-4ec6-d4f12ebf7a0e/pr_source.png/392x696bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/30/a6/4f/30a64fe0-6b47-4396-058c-c3d52b7b55c7/pr_source.png/392x696bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/14/67/69/146769c9-dabd-78e7-91df-a43c45d7c7b6/pr_source.png/392x696bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/34/bd/50/34bd50d0-2c63-fdcd-b856-eaece15d0b2d/pr_source.png/392x696bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c8/38/a8/c838a847-3746-10f6-dd00-13cd425d33c4/pr_source.png/392x696bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/09/f7/01/09f70119-7573-1b63-6070-e0e6298e6128/pr_source.png/392x696bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3e/0a/68/3e0a68d7-1a92-ad22-538c-a692f1092872/pr_source.png/392x696bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/97/39/da/9739dabf-537d-3bba-191b-a397448ec5fd/pr_source.png/392x696bb.png" /><h3>iPad</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/87/d9/82/87d9829c-4591-2d9e-d69f-7d3151f2cfa6/pr_source.png/576x768bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1f/49/1f/1f491fda-b90e-ec50-2dd8-4fb22b162d0b/pr_source.png/576x768bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7a/45/57/7a455764-dbac-ea49-7d97-fd319dd4d7bd/pr_source.png/576x768bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/46/c2/ba/46c2badd-4c4e-2ab3-e173-b3f2f9e2129a/pr_source.png/576x768bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/33/ed/8c/33ed8c12-0717-ffd1-99bd-01de5a0e3d09/pr_source.png/576x768bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0f/de/93/0fde933a-3be0-5b57-7837-88ec49efb8a1/pr_source.png/576x768bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4d/3e/17/4d3e1757-e40b-e022-912d-6c31368b4582/pr_source.png/576x768bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bd/24/6a/bd246a3f-3247-5638-fd24-e21ecfd64991/pr_source.png/576x768bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4e/55/ce/4e55ce06-b524-5579-98b5-0bcd73345c5c/pr_source.png/576x768bb.png" />]]></content>
     </entry>
 </feed>

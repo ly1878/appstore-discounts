@@ -1,5 +1,25 @@
 [
   {
+    "trackId": 1481853033,
+    "region": "tr",
+    "timestamp": 1796042156919,
+    "discounts": [
+      {
+        "type": "price",
+        "name": "Price",
+        "from": "₺3.999,99",
+        "to": "₺3.199,99",
+        "range": "[₺2.999,99 ~ ₺6.999,99]"
+      }
+    ],
+    "price": 3199.99,
+    "formattedPrice": "₺3.199,99",
+    "currency": "TRY",
+    "trackViewUrl": "https://apps.apple.com/tr/app/id1481853033",
+    "trackName": "Strongbox Pro",
+    "firstRecordedAt": 1742264150416
+  },
+  {
     "trackId": 1490607195,
     "region": "tr",
     "timestamp": 1795794406246,

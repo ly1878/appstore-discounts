@@ -120159,6 +120159,22 @@
     "history": [
       [
         {
+          "timestamp": 1796042156919,
+          "price": 558,
+          "formattedPrice": "¥558.00",
+          "inAppPurchases": {
+            "Little Tip": "¥38.00",
+            "Annual Tip": "¥128.00",
+            "Monthly Tip": "¥19.00",
+            "Huge Tip": "¥1,298.00",
+            "Large Tip": "¥698.00",
+            "Medium Tip": "¥148.00",
+            "Small Tip": "¥68.00"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1784045675320,
           "price": 698,
           "formattedPrice": "¥698.00",

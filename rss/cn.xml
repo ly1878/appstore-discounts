@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://github.com/appstore-discounts/appstore-discounts/rss/cn.xml</id>
     <title>App Store Discounts（CN）</title>
-    <updated>2026-11-27T15:46:54.497Z</updated>
+    <updated>2026-11-30T12:36:12.749Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>Eyelly wu</name>
@@ -20,7 +20,7 @@ feedId:157007849019630592+userId:73658201673997312</subtitle>
         <title type="html"><![CDATA[🎉 欢迎订阅 App Store Discounts]]></title>
         <id>welcomecn</id>
         <link href="https://github.com/appstore-discounts/appstore-discounts"/>
-        <updated>2026-11-27T15:46:54.498Z</updated>
+        <updated>2026-11-30T12:36:12.750Z</updated>
         <summary type="html"><![CDATA[感谢您订阅我们的 RSS 源，我们是一个致力于为全球用户带来 App Store 最新折扣信息的社区驱动项目。我们的目标是让每一位用户都能第一时间掌握心爱应用的优惠动态，无论是应用本身的价格下调，还是内购项目的限时促销，我们都将为您一网打尽！]]></summary>
         <content type="html"><![CDATA[<p>感谢您订阅我们的 RSS 源，我们是一个致力于为全球用户带来 App Store 最新折扣信息的社区驱动项目。我们的目标是让每一位用户都能第一时间掌握心爱应用的优惠动态，无论是应用本身的价格下调，还是内购项目的限时促销，我们都将为您一网打尽！</p><h1>关于我们的 RSS 源</h1><ul>
   <li>专注于推送 App Store 应用的优惠信息</li><li>只要应用价格降低或内购项降价，我们就会及时推送</li><li>每个应用的优惠信息以单独的 feed 形式呈现</li><li>RSS 源完全开源，您可以随时查看、贡献和添加您关注的应用</li>
@@ -28,9 +28,9 @@ feedId:157007849019630592+userId:73658201673997312</subtitle>
     </entry>
     <entry>
         <title type="html"><![CDATA[统计数据报告]]></title>
-        <id>rankingcnFri, 27 Nov 2026 15:46:54 GMT</id>
+        <id>rankingcnMon, 30 Nov 2026 12:36:12 GMT</id>
         <link href="https://github.com/appstore-discounts/appstore-discounts"/>
-        <updated>2026-11-27T15:46:54.498Z</updated>
+        <updated>2026-11-30T12:36:12.751Z</updated>
         <summary type="html"><![CDATA[最新统计数据报告]]></summary>
         <content type="html"><![CDATA[<h2>追踪的国家或地区</h2><ol>
   <li>
@@ -137,6 +137,23 @@ feedId:157007849019630592+userId:73658201673997312</subtitle>
         </ul>
       </td>
     </tr>
+    <tr>
+      <td>
+        <b>3</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/1481853033?lang=zh-CN">Strongbox Pro</a>
+      </td>
+      <td>
+        <ul>
+          <li>
+            <span>总次数</span>：<b>1</b>
+          </li><li>
+            <span>价格</span>：<b>1</b>
+          </li>
+        </ul>
+      </td>
+    </tr>
   </tbody>
 </table><h2>禁用推送应用列表</h2><table>
   <thead>
@@ -160,6 +177,85 @@ feedId:157007849019630592+userId:73658201673997312</subtitle>
 </table>]]></content>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Strongbox Pro]]></title>
+        <id>Strongbox Pro-cn-1796042156919</id>
+        <link href="https://appstore-discounts.eyelly.me/cn/1481853033?lang=zh-CN"/>
+        <updated>2026-11-30T12:35:56.919Z</updated>
+        <summary type="html"><![CDATA[价格: ¥698.00 → ¥558.00]]></summary>
+        <content type="html"><![CDATA[<a href="https://appstore-discounts.eyelly.me/cn/1481853033?lang=zh-CN">
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/1f/2d/a31f2d5f-133b-4b21-c6bc-1e62ddf5dba7/strongboxiconpro-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/60x60bb.jpg" />
+</a><h2>
+  优惠信息（价格：<span>¥698.00</span> → <b>
+  <strong>¥558.00</strong>
+</b><span>[¥329.00 ~ ¥898.00]</span>）
+</h2><h2>全部价格信息</h2><p>
+  价格：<b>¥558.00</b>
+</p><h3>App内购买</h3><ul>
+  <li>
+    Little Tip：<b>¥38.00</b>
+  </li><li>
+    Annual Tip：<b>¥128.00</b>
+  </li><li>
+    Monthly Tip：<b>¥19.00</b>
+  </li><li>
+    Huge Tip：<b>¥1,298.00</b>
+  </li><li>
+    Large Tip：<b>¥698.00</b>
+  </li><li>
+    Medium Tip：<b>¥148.00</b>
+  </li><li>
+    Small Tip：<b>¥68.00</b>
+  </li>
+</ul><h2>应用描述</h2><p>
+  Strongbox 是一款用于安全存储所有密码并由一个主密码保护的应用程序。支持开源的  Password Safe 和 KeePass 格式。
+
+*** 功能 ***
+- 面容 ID 或 触控 ID 解锁，方便、安全、快捷。
+
+- PIN 码解锁与 Duress PIN 选项，为那些棘手的情况。
+
+- YubiKey 保护 - 用硬件令牌保护您的数据库。
+
+- 安全 - 由经过时间检验的军事级加密技术保护。
+
+- 私密性 - 为您的敏感文件、照片和视频提供隔离的应用程序内附件查看器。
+
+- 审计您的密码 - 自动检查您数据库的弱密码，包括 "Have I Been Pwned?" 检查。
+
+- 云支持，所以你可以使用 iCloud、Dropbox、OneDrive、Google Drive、WebDAV 或 SFTP 安全地访问您的云，即使您处于离线状态。使用内建的文件应用程序，以获得许多其他存储选项，或仅在您的本地设备上安全地存储它们。由您选择您的存储方式。
+
+- 通过深度搜索，即时、强大地搜索您的整套密码和隐私。自动完成新条目，并自动生成安全密码。
+
+- 兼容 - 通过文件应用程序、电子邮件、CSV、iTunes 文件共享或使用云存储导入/导出。
+
+- 符合标准 - 使用经过时间检验的 Password Safe 和 KeePass 格式，所以你可以导入任何现有的密码保险箱。
+
+- 功能丰富 
+   - 令人难以置信的可配置密码生成，包括 Diceware(XKCD) 和常规密码。
+   - 定时自动清除剪贴板。
+   - 输入历史。
+   - KeePass 字段偏好、标签、自定义图标和收藏夹图标 (包括自动搜索和下载)。
+   - 双因素验证码 (TOTP) - 二维码、Steam 和手动。
+
+*** Strongbox 是免费增值应用 ***。
+这意味着 Strongbox 是免费的，但如果你喜欢，也有增强的专业功能。如果你愿意，你可以选择 90 天免费试用所有的专业功能，没有任何账单，但大多数人认为免费版完全足够。
+
+---------------------------------------------------------------------
+- Strongbox 为 Pro 版提供应用内购买服务 (包括自动续订和一次性付款)。
+- 也有直接/预付 (即非应用内购买) 的选项，详情请见 Strongbox 网站。
+- 订阅可自动续订，并可循环计费。可随时取消。
+- 订阅的时间段为每月、每三个月或每年，由用户自行决定。
+- 用户还可以选择购买 "终身" 的 Pro 版应用。
+- 付款将在确认购买时从 iTunes 账户中扣除。
+- 除非在当期结束前至少 24 小时关闭自动更新功能，否则订阅将自动更新。
+- 账户将在当期结束前 24 小时内进行续费，并确定续费费用。
+- 用户可对订阅进行管理，购买后可进入用户的账户设置中关闭自动续费功能。
+- 如果有提供免费试用期，其任何未使用部分将在用户购买订阅后被收回。
+- Strongbox 的隐私政策可以在这里找到: https://strongboxsafe.com/privacy-policy/
+- Strongbox 的使用条款可以在这里找到: https://strongboxsafe.com/terms/
+</p><h2>应用截屏</h2><h3>iPhone</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f8/ec/ca/f8ecca32-07b9-15ea-6a35-a745e99bef1e/pr_source.png/392x696bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/19/e6/dd/19e6dd17-479d-6981-d740-522a79e88a3c/pr_source.png/392x696bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2a/cd/a7/2acda7ad-bc99-54ff-4ec6-d4f12ebf7a0e/pr_source.png/392x696bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/30/a6/4f/30a64fe0-6b47-4396-058c-c3d52b7b55c7/pr_source.png/392x696bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/14/67/69/146769c9-dabd-78e7-91df-a43c45d7c7b6/pr_source.png/392x696bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/34/bd/50/34bd50d0-2c63-fdcd-b856-eaece15d0b2d/pr_source.png/392x696bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c8/38/a8/c838a847-3746-10f6-dd00-13cd425d33c4/pr_source.png/392x696bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/09/f7/01/09f70119-7573-1b63-6070-e0e6298e6128/pr_source.png/392x696bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3e/0a/68/3e0a68d7-1a92-ad22-538c-a692f1092872/pr_source.png/392x696bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/97/39/da/9739dabf-537d-3bba-191b-a397448ec5fd/pr_source.png/392x696bb.png" /><h3>iPad</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/87/d9/82/87d9829c-4591-2d9e-d69f-7d3151f2cfa6/pr_source.png/576x768bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1f/49/1f/1f491fda-b90e-ec50-2dd8-4fb22b162d0b/pr_source.png/576x768bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7a/45/57/7a455764-dbac-ea49-7d97-fd319dd4d7bd/pr_source.png/576x768bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/46/c2/ba/46c2badd-4c4e-2ab3-e173-b3f2f9e2129a/pr_source.png/576x768bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/33/ed/8c/33ed8c12-0717-ffd1-99bd-01de5a0e3d09/pr_source.png/576x768bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0f/de/93/0fde933a-3be0-5b57-7837-88ec49efb8a1/pr_source.png/576x768bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4d/3e/17/4d3e1757-e40b-e022-912d-6c31368b4582/pr_source.png/576x768bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bd/24/6a/bd246a3f-3247-5638-fd24-e21ecfd64991/pr_source.png/576x768bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4e/55/ce/4e55ce06-b524-5579-98b5-0bcd73345c5c/pr_source.png/576x768bb.png" />]]></content>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[AppRaven: 免费应用程序]]></title>
         <id>AppRaven: 免费应用程序-cn-1795794406246</id>
         <link href="https://appstore-discounts.eyelly.me/cn/1490607195?lang=zh-CN"/>
@@ -180,70 +276,6 @@ feedId:157007849019630592+userId:73658201673997312</subtitle>
     每月支持者：<b>¥15.00</b>
   </li><li>
     AppRaven Lifetime：<b>¥38.00</b>
-  </li><li>
-    Yearly Supporter：<b>¥88.00</b>
-  </li><li>
-    Nice Tip：<b>¥8.00</b>
-  </li><li>
-    Amazing Tip：<b>¥22.00</b>
-  </li><li>
-    Enormous Tip：<b>¥68.00</b>
-  </li><li>
-    Fearless Tip：<b>¥148.00</b>
-  </li><li>
-    Generous Tip：<b>¥38.00</b>
-  </li>
-</ul><h2>应用描述</h2><p>
-  ”如何找到更好的应用？“
-
-AppRaven [老鹰] 帮助发现 更多优秀应用和游戏！通过社区用户，可以分享优秀应用和心得；通过收藏列表，可以获得应用最优惠的价格！
-
-==AppRaven功能特点===
-
-发现优秀应用 [鹰的视野]
-• 每天更新最流行的应用，提供详细的应用详情
-• 创建自己的应用收藏，查看社区用户的收藏列表
-• 按照自己的兴趣将应用进行详细分类
-• 关注感兴趣的应用或开发者，及时获取通知
-
-发现优惠价格 [鹰的眼睛]
-• 每天更新优惠的应用或内购，随时随地节省时间和金钱
-• 通过 AppStore 直接导入应用，获取应用的优惠或更新通知
-• 查看应用的历史价格和历史版本
-• 随时随地获取限免的应用和游戏
-
-参与社区交流 [鹰的翅膀]
-• 发现更多热爱应用的朋友，互相分享优秀的应用
-• 通过互动，相互推荐和评论，发现更适合自己的应用
-• 发表自己的评价和意见，有利于应用或开发者更好的改进
-• 回复自己对应用的看法，给其他社区用户有用的帮助
-
-更多发现，等你体验...
- 
-AppRaven [老鹰] 将始终免费、无广告，只为美好体验！
-</p><h2>应用截屏</h2><h3>iPhone</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple114/v4/3a/6b/63/3a6b63ea-81f9-93c8-9315-d8472490012e/pr_source.jpg/392x696bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple114/v4/62/3a/86/623a863c-51ad-9b1a-56f8-a8cc46ab8c39/pr_source.jpg/392x696bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple114/v4/f0/73/b3/f073b38b-8597-3891-3742-c72cc913fec6/pr_source.jpg/392x696bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/d4/37/d6/d437d64d-aa21-a896-34d5-dff95b3b666b/pr_source.jpg/392x696bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple114/v4/98/39/4d/98394da7-ba85-aef2-7d61-3cf961ae8677/pr_source.jpg/392x696bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/04/24/4d/04244d15-a3e4-c958-8dd8-87cc02c0d25f/pr_source.jpg/392x696bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/e3/b4/15/e3b41523-85b3-ad69-a585-9cce55c36516/pr_source.jpg/392x696bb.jpg" /><h3>iPad</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource114/v4/02/2c/0e/022c0e96-4083-6371-22c8-bcba0ed1c474/b99341c0-8270-43d7-9fca-19f0d0f70023_DiscoverNewApps-iPad.png/576x768bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource114/v4/a6/85/1d/a6851de1-5ab0-5d7e-5da3-48a059bbca7e/6c6a5b8c-a754-4160-baaf-8d2698548781_SaveMoney-iPad.png/576x768bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/12/15/2b/12152bc2-7f68-d4da-06a1-74532c8252db/862c5810-d56c-49a8-944b-d99b9cc03ba6_RateComment-iPad.png/576x768bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/71/94/02/7194022a-1172-468a-1344-34e792817035/b3a75ae6-e0f9-4d59-bad0-c2cf1b144ad7_TrackYourApps-iPad.png/576x768bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource114/v4/71/88/56/71885691-9f79-4e29-0bfa-cc38f746798c/9e16beaf-fc84-45d8-af82-7f694ca6038a_CreateCollections-iPad.png/576x768bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/21/ea/71/21ea712f-21a5-5412-a59f-8fdfa49d3e4a/26586f77-b864-4871-af5b-fd71dd9a5ea2_JoinCommunity-iPad.png/576x768bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/fc/d0/21/fcd02179-de77-e71e-9b86-a32c208022db/debd79ac-bcb2-4f3a-a67a-66bcebbff729_GetNotified-iPad.png/576x768bb.png" />]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AppRaven: 免费应用程序]]></title>
-        <id>AppRaven: 免费应用程序-cn-1795725657669</id>
-        <link href="https://appstore-discounts.eyelly.me/cn/1490607195?lang=zh-CN"/>
-        <updated>2026-11-26T20:40:57.669Z</updated>
-        <summary type="html"><![CDATA[AppRaven Lifetime: ¥198.00 → ¥98.00]]></summary>
-        <content type="html"><![CDATA[<a href="https://appstore-discounts.eyelly.me/cn/1490607195?lang=zh-CN">
-  <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ae/a9/c7/aea9c786-fe0b-6cdc-11a5-a7bbef37a637/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/60x60bb.jpg" />
-</a><h2>优惠信息</h2><h3>App内购买</h3><ul>
-  <li>
-    <strong>AppRaven Lifetime：</strong><span>¥198.00</span> → <b>
-  <strong>¥98.00</strong>
-</b><span>[¥98.00 ~ ¥198.00]</span>
-  </li>
-</ul><h2>全部价格信息</h2><p>
-  价格：<b>免费</b>
-</p><h3>App内购买</h3><ul>
-  <li>
-    每月支持者：<b>¥15.00</b>
-  </li><li>
-    AppRaven Lifetime：<b>¥98.00</b>
   </li><li>
     Yearly Supporter：<b>¥88.00</b>
   </li><li>
