@@ -147349,6 +147349,18 @@
     "history": [
       [
         {
+          "timestamp": 1796102274674,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "ShellFish Monthly subscription": "$2.99",
+            "ShellFish Lifetime Pro Unlock": "$29.99",
+            "ShellFish Annual subscription": "$14.99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1794789111965,
           "price": 0,
           "formattedPrice": "Free",

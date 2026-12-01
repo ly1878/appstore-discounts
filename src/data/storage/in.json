@@ -165,7 +165,7 @@
       "price": 0,
       "formattedPrice": "Free",
       "ShellFish Monthly subscription": "₹ 299",
-      "ShellFish Lifetime Pro Unlock": "₹ 1,649",
+      "ShellFish Lifetime Pro Unlock": "₹ 2,499",
       "ShellFish Annual subscription": "₹ 1,299"
     },
     "minPriceInfo": {
@@ -176,6 +176,18 @@
       "ShellFish Annual subscription": "₹ 1,299"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796102274674,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "ShellFish Lifetime Pro Unlock": "₹ 2,499",
+            "ShellFish Monthly subscription": "₹ 299",
+            "ShellFish Annual subscription": "₹ 1,299"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1794964538779,
