@@ -173246,6 +173246,22 @@
     "history": [
       [
         {
+          "timestamp": 1796172009215,
+          "price": 3999.99,
+          "formattedPrice": "₺3.999,99",
+          "inAppPurchases": {
+            "Annual Tip": "₺239,99",
+            "Monthly Tip": "₺35,99",
+            "Huge Tip": "₺9.999,99",
+            "Large Tip": "₺4.999,99",
+            "Medium Tip": "₺999,99",
+            "Small Tip": "₺499,99",
+            "Little Tip": "₺249,99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1796042156919,
           "price": 3199.99,
           "formattedPrice": "₺3.199,99",

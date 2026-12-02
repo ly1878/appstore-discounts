@@ -229,6 +229,22 @@
     "history": [
       [
         {
+          "timestamp": 1796172009215,
+          "price": 9900,
+          "formattedPrice": "₹ 9,900",
+          "inAppPurchases": {
+            "Annual Tip": "₹ 1,799",
+            "Monthly Tip": "₹ 269",
+            "Huge Tip": "₹ 19,900",
+            "Large Tip": "₹ 9,900",
+            "Medium Tip": "₹ 1,999",
+            "Small Tip": "₹ 999",
+            "Little Tip": "₹ 499"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1796042156919,
           "price": 7900,
           "formattedPrice": "₹ 7,900",
