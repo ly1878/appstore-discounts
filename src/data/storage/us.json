@@ -191378,6 +191378,22 @@
     "history": [
       [
         {
+          "timestamp": 1796260563750,
+          "price": 99.99,
+          "formattedPrice": "$99.99",
+          "inAppPurchases": {
+            "Little Tip": "$4.99",
+            "Annual Tip": "$19.99",
+            "Medium Tip": "$19.99",
+            "Monthly Tip": "$2.99",
+            "Small Tip": "$9.99",
+            "Huge Tip": "$199.99",
+            "Large Tip": "$99.99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1796042156919,
           "price": 79.99,
           "formattedPrice": "$79.99",

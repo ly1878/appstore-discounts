@@ -4699,11 +4699,11 @@
     "trackName": "LDOCE",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 1299.99,
-      "formattedPrice": "₺1.299,99",
-      "Example Sounds download activation": "₺49,99",
+      "price": 1499.99,
+      "formattedPrice": "₺1.499,99",
+      "Example Sounds download activation": "₺59,99",
       "Example sentence search activation": "₺0,00",
-      "Longman Activator Thesaurus": "₺399,99"
+      "Longman Activator Thesaurus": "₺499,99"
     },
     "minPriceInfo": {
       "price": 1299.99,
@@ -4713,6 +4713,18 @@
       "Longman Activator Thesaurus": "₺399,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796260563750,
+          "price": 1499.99,
+          "formattedPrice": "₺1.499,99",
+          "inAppPurchases": {
+            "Example Sounds download activation": "₺59,99",
+            "Example sentence search activation": "₺0,00",
+            "Longman Activator Thesaurus": "₺499,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1773767523292,
@@ -13122,14 +13134,22 @@
     "trackName": "AnkiMobile Flashcards",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 1299.99,
-      "formattedPrice": "₺1.299,99"
+      "price": 1499.99,
+      "formattedPrice": "₺1.499,99"
     },
     "minPriceInfo": {
       "price": 999.99,
       "formattedPrice": "₺999,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796260563750,
+          "price": 1499.99,
+          "formattedPrice": "₺1.499,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1763345024209,
@@ -99531,14 +99551,14 @@
     "maxPriceInfo": {
       "price": 0,
       "formattedPrice": "Free",
-      "All Features": "₺499,99",
-      "Loupe Tool": "₺99,99",
-      "Spotlight Tool": "₺99,99",
-      "Text Highlighter & Redaction Tool": "₺99,99",
-      "All Text Styles & Fonts": "₺99,99",
-      "All Obscuration Styles": "₺99,99",
-      "Blur Tool": "₺99,99",
-      "Color Customization": "₺99,99"
+      "All Features": "₺599,99",
+      "Loupe Tool": "₺119,99",
+      "Spotlight Tool": "₺119,99",
+      "Text Highlighter & Redaction Tool": "₺119,99",
+      "All Text Styles & Fonts": "₺119,99",
+      "All Obscuration Styles": "₺119,99",
+      "Blur Tool": "₺119,99",
+      "Color Customization": "₺119,99"
     },
     "minPriceInfo": {
       "price": 0,
@@ -99553,6 +99573,23 @@
       "Color Customization": "₺99,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796260563750,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "All Features": "₺599,99",
+            "Loupe Tool": "₺119,99",
+            "Spotlight Tool": "₺119,99",
+            "Text Highlighter & Redaction Tool": "₺119,99",
+            "All Text Styles & Fonts": "₺119,99",
+            "All Obscuration Styles": "₺119,99",
+            "Blur Tool": "₺119,99",
+            "Color Customization": "₺119,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1789379052513,
@@ -114515,7 +114552,7 @@
       "formattedPrice": "Free",
       "Autorenew yearly VIP": "₺499,99",
       "Autorenew monthly VIP": "₺28,99",
-      "Upgrade to VIP for life time": "₺2.499,99"
+      "Upgrade to VIP for life time": "₺2.999,99"
     },
     "minPriceInfo": {
       "price": 0,
@@ -114525,6 +114562,18 @@
       "Upgrade to VIP for life time": "₺2.499,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796260563750,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "Autorenew yearly VIP": "₺499,99",
+            "Autorenew monthly VIP": "₺28,99",
+            "Upgrade to VIP for life time": "₺2.999,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1789379052513,
@@ -175404,11 +175453,11 @@
       "formattedPrice": "₺6.999,99",
       "Annual Tip": "₺239,99",
       "Monthly Tip": "₺35,99",
-      "Huge Tip": "₺9.999,99",
-      "Large Tip": "₺4.999,99",
-      "Medium Tip": "₺999,99",
-      "Small Tip": "₺499,99",
-      "Little Tip": "₺249,99"
+      "Huge Tip": "₺12.999,99",
+      "Large Tip": "₺5.999,99",
+      "Medium Tip": "₺1.299,99",
+      "Small Tip": "₺599,99",
+      "Little Tip": "₺299,99"
     },
     "minPriceInfo": {
       "price": 2999.99,
@@ -175422,6 +175471,22 @@
       "Little Tip": "₺229,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796260563750,
+          "price": 3999.99,
+          "formattedPrice": "₺3.999,99",
+          "inAppPurchases": {
+            "Annual Tip": "₺239,99",
+            "Monthly Tip": "₺35,99",
+            "Huge Tip": "₺12.999,99",
+            "Large Tip": "₺5.999,99",
+            "Medium Tip": "₺1.299,99",
+            "Small Tip": "₺599,99",
+            "Little Tip": "₺299,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796172009215,
@@ -176398,11 +176463,11 @@
       "Monthly Supporter": "₺12,99",
       "Yearly Supporter": "₺79,99",
       "AppRaven Lifetime": "₺899,99",
-      "Amazing Tip": "₺149,99",
-      "Enormous Tip": "₺499,99",
-      "Fearless Tip": "₺999,99",
-      "Nice Tip": "₺49,99",
-      "Generous Tip": "₺249,99"
+      "Amazing Tip": "₺199,99",
+      "Enormous Tip": "₺599,99",
+      "Fearless Tip": "₺1.299,99",
+      "Nice Tip": "₺59,99",
+      "Generous Tip": "₺299,99"
     },
     "minPriceInfo": {
       "price": 0,
@@ -176417,6 +176482,23 @@
       "Generous Tip": "₺249,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796260563750,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "Monthly Supporter": "₺12,99",
+            "Yearly Supporter": "₺79,99",
+            "AppRaven Lifetime": "₺799,99",
+            "Amazing Tip": "₺199,99",
+            "Enormous Tip": "₺599,99",
+            "Fearless Tip": "₺1.299,99",
+            "Nice Tip": "₺59,99",
+            "Generous Tip": "₺299,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796005131522,
@@ -206170,14 +206252,22 @@
     "trackName": "Stash - Rule Based Proxy",
     "region": "tr",
     "maxPriceInfo": {
-      "price": 299.99,
-      "formattedPrice": "₺299,99"
+      "price": 399.99,
+      "formattedPrice": "₺399,99"
     },
     "minPriceInfo": {
       "price": 149.99,
       "formattedPrice": "₺149,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796260563750,
+          "price": 399.99,
+          "formattedPrice": "₺399,99",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1763345024209,
@@ -282626,7 +282716,7 @@
     "maxPriceInfo": {
       "price": 0,
       "formattedPrice": "Free",
-      "Cat Pro": "₺1.299,99",
+      "Cat Pro": "₺1.499,99",
       "Premium (3 Month)": "₺399,99",
       "Premium (12 Month)": "₺999,99",
       "Premium (1 Month)": "₺149,99"
@@ -282640,6 +282730,19 @@
       "Premium (1 Month)": "₺149,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796260563750,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "Cat Pro": "₺1.499,99",
+            "Premium (3 Month)": "₺399,99",
+            "Premium (12 Month)": "₺999,99",
+            "Premium (1 Month)": "₺149,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1788489063218,
@@ -282818,10 +282921,10 @@
     "maxPriceInfo": {
       "price": 0,
       "formattedPrice": "Free",
-      "Lifetime Pro(Suite)": "₺699,99",
-      "Lifetime Pro(AppleTV)": "₺499,99",
-      "Lifetime Pro(iPhone+iPad)": "₺499,99",
-      "Lifetime Pro(Mac)": "₺499,99",
+      "Lifetime Pro(Suite)": "₺799,99",
+      "Lifetime Pro(AppleTV)": "₺599,99",
+      "Lifetime Pro(iPhone+iPad)": "₺599,99",
+      "Lifetime Pro(Mac)": "₺599,99",
       "Lifetime Pro(Upgrade to Suite)": "₺399,99"
     },
     "minPriceInfo": {
@@ -282834,6 +282937,20 @@
       "Lifetime Pro(Upgrade to Suite)": "₺399,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796260563750,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "Lifetime Pro(Suite)": "₺799,99",
+            "Lifetime Pro(iPhone+iPad)": "₺599,99",
+            "Lifetime Pro(AppleTV)": "₺599,99",
+            "Lifetime Pro(Mac)": "₺599,99",
+            "Lifetime Pro(Upgrade to Suite)": "₺399,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1793683987952,
@@ -282859,7 +282976,7 @@
       "formattedPrice": "Free",
       "Pro Yearly Subscription": "₺499,99",
       "Pro Monthly Subscription": "₺79,99",
-      "Pro Lifetime": "₺1.499,99"
+      "Pro Lifetime": "₺1.999,99"
     },
     "minPriceInfo": {
       "price": 0,
@@ -282869,6 +282986,18 @@
       "Pro Lifetime": "₺1.499,99"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796260563750,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "Pro Yearly Subscription": "₺499,99",
+            "Pro Monthly Subscription": "₺79,99",
+            "Pro Lifetime": "₺1.999,99"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1793683987952,

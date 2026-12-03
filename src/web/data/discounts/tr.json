@@ -2,6 +2,46 @@
   {
     "trackId": 1481853033,
     "region": "tr",
+    "timestamp": 1796260563750,
+    "discounts": [
+      {
+        "type": "inAppPurchase",
+        "name": "Medium Tip",
+        "from": "₺999,99",
+        "to": "₺1.299,99",
+        "range": "[₺899,99 ~ ₺1.299,99]"
+      }
+    ],
+    "price": 3999.99,
+    "formattedPrice": "₺3.999,99",
+    "currency": "TRY",
+    "trackViewUrl": "https://apps.apple.com/tr/app/id1481853033",
+    "trackName": "Strongbox Pro",
+    "firstRecordedAt": 1742264150416
+  },
+  {
+    "trackId": 1490607195,
+    "region": "tr",
+    "timestamp": 1796260563750,
+    "discounts": [
+      {
+        "type": "inAppPurchase",
+        "name": "Fearless Tip",
+        "from": "₺999,99",
+        "to": "₺1.299,99",
+        "range": "[₺999,99 ~ ₺1.299,99]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "Free",
+    "currency": "TRY",
+    "trackViewUrl": "https://apps.apple.com/tr/app/id1490607195",
+    "trackName": "AppRaven: Apps Gone Free",
+    "firstRecordedAt": 1788520967639
+  },
+  {
+    "trackId": 1481853033,
+    "region": "tr",
     "timestamp": 1796042156919,
     "discounts": [
       {

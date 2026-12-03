@@ -13083,10 +13083,10 @@
   {
     "trackId": 1481853033,
     "region": "us",
-    "timestamp": 1796042156919,
+    "timestamp": 1796260563750,
     "discounts": [],
-    "price": 79.99,
-    "formattedPrice": "$79.99",
+    "price": 99.99,
+    "formattedPrice": "$99.99",
     "currency": "USD",
     "trackViewUrl": "https://apps.apple.com/us/app/id1481853033",
     "trackName": "Strongbox Pro",
