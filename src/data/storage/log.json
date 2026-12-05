@@ -1,5 +1,40 @@
 [
   {
+    "timestamp": 1796447049668,
+    "regionAppInfo": {
+      "cn": [],
+      "us": [],
+      "in": [
+        {
+          "trackId": 1490607195,
+          "trackName": "AppRaven: Apps Gone Free",
+          "inAppPurchasesTimes": 2
+        },
+        {
+          "trackId": 1596063349,
+          "trackName": "Stash - Rule Based Proxy",
+          "inAppPurchasesTimes": 2
+        }
+      ],
+      "tr": [
+        {
+          "trackId": 1481853033,
+          "trackName": "Strongbox Pro",
+          "inAppPurchasesTimes": 2
+        }
+      ]
+    },
+    "duration": "14.625s",
+    "regionAppCount": {
+      "cn": 10,
+      "us": 10,
+      "in": 10,
+      "tr": 11
+    },
+    "limitCount": 3,
+    "inAppPurchasesScrapeType": "fetch"
+  },
+  {
     "timestamp": 1796422493360,
     "regionAppInfo": {
       "cn": [],
@@ -285,23 +320,5 @@
     },
     "limitCount": 2,
     "inAppPurchasesScrapeType": "fetch"
-  },
-  {
-    "timestamp": 1795826921483,
-    "regionAppInfo": {
-      "cn": [],
-      "us": [],
-      "in": [],
-      "tr": []
-    },
-    "duration": "30.866s",
-    "regionAppCount": {
-      "cn": 10,
-      "us": 10,
-      "in": 10,
-      "tr": 11
-    },
-    "limitCount": 2,
-    "inAppPurchasesScrapeType": "playwright"
   }
 ]
