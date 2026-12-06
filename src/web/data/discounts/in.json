@@ -1,5 +1,25 @@
 [
   {
+    "trackId": 1490607195,
+    "region": "in",
+    "timestamp": 1796594973534,
+    "discounts": [
+      {
+        "type": "inAppPurchase",
+        "name": "AppRaven Lifetime",
+        "from": "₹ 1,499",
+        "to": "₹ 999",
+        "range": "[₹ 599 ~ ₹ 1,499]"
+      }
+    ],
+    "price": 0,
+    "formattedPrice": "Free",
+    "currency": "INR",
+    "trackViewUrl": "https://apps.apple.com/in/app/id1490607195",
+    "trackName": "AppRaven: Apps Gone Free",
+    "firstRecordedAt": 1794964538779
+  },
+  {
     "trackId": 1481853033,
     "region": "in",
     "timestamp": 1796042156919,
