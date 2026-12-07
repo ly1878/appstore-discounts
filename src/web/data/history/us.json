@@ -195233,6 +195233,23 @@
     "history": [
       [
         {
+          "timestamp": 1796619744402,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "Monthly Supporter": "$1.99",
+            "AppRaven Lifetime": "$29.99",
+            "Yearly Supporter": "$11.99",
+            "Nice Tip": "$0.99",
+            "Amazing Tip": "$2.99",
+            "Enormous Tip": "$9.99",
+            "Fearless Tip": "$19.99",
+            "Generous Tip": "$4.99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1795725657669,
           "price": 0,
           "formattedPrice": "Free",

@@ -176484,6 +176484,23 @@
     "history": [
       [
         {
+          "timestamp": 1796619744402,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "Monthly Supporter": "₺12,99",
+            "Yearly Supporter": "₺79,99",
+            "AppRaven Lifetime": "₺899,99",
+            "Amazing Tip": "₺199,99",
+            "Enormous Tip": "₺599,99",
+            "Fearless Tip": "₺1.299,99",
+            "Nice Tip": "₺59,99",
+            "Generous Tip": "₺299,99"
+          }
+        }
+      ],
+      [
+        {
           "timestamp": 1796260563750,
           "price": 0,
           "formattedPrice": "Free",
