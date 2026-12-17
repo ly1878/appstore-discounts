@@ -1,5 +1,23 @@
 [
   {
+    "timestamp": 1797508926581,
+    "regionAppInfo": {
+      "cn": [],
+      "us": [],
+      "in": [],
+      "tr": []
+    },
+    "duration": "18.541s",
+    "regionAppCount": {
+      "cn": 10,
+      "us": 10,
+      "in": 10,
+      "tr": 11
+    },
+    "limitCount": 3,
+    "inAppPurchasesScrapeType": "playwright"
+  },
+  {
     "timestamp": 1797479398203,
     "regionAppInfo": {
       "cn": [],
@@ -188,35 +206,6 @@
       "tr": []
     },
     "duration": "16.653s",
-    "regionAppCount": {
-      "cn": 10,
-      "us": 10,
-      "in": 10,
-      "tr": 11
-    },
-    "limitCount": 2,
-    "inAppPurchasesScrapeType": "fetch"
-  },
-  {
-    "timestamp": 1796886836481,
-    "regionAppInfo": {
-      "cn": [],
-      "us": [
-        {
-          "trackId": 6443975850,
-          "trackName": "SenPlayer - Media Player",
-          "inAppPurchasesTimes": 2
-        },
-        {
-          "trackId": 6791254308,
-          "trackName": "QKeyboard: AI Writing",
-          "inAppPurchasesTimes": 2
-        }
-      ],
-      "in": [],
-      "tr": []
-    },
-    "duration": "12.962s",
     "regionAppCount": {
       "cn": 10,
       "us": 10,
