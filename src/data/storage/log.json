@@ -1,5 +1,23 @@
 [
   {
+    "timestamp": 1797778619454,
+    "regionAppInfo": {
+      "cn": [],
+      "us": [],
+      "in": [],
+      "tr": []
+    },
+    "duration": "9.02s",
+    "regionAppCount": {
+      "cn": 10,
+      "us": 11,
+      "in": 11,
+      "tr": 11
+    },
+    "limitCount": 4,
+    "inAppPurchasesScrapeType": "fetch"
+  },
+  {
     "timestamp": 1797756662304,
     "regionAppInfo": {
       "cn": [],
