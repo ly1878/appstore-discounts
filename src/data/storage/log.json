@@ -1,5 +1,49 @@
 [
   {
+    "timestamp": 1797846770110,
+    "regionAppInfo": {
+      "cn": [],
+      "us": [],
+      "in": [
+        {
+          "trackId": 6443975850,
+          "trackName": "SenPlayer - Media Player",
+          "inAppPurchasesTimes": 8
+        },
+        {
+          "trackId": 6791254308,
+          "trackName": "QKeyboard: AI Writing",
+          "inAppPurchasesTimes": 8
+        },
+        {
+          "trackId": 1481853033,
+          "trackName": "Strongbox Pro",
+          "inAppPurchasesTimes": 8
+        },
+        {
+          "trackId": 6477843068,
+          "trackName": "Cat Keyboard - Easy Paste",
+          "inAppPurchasesTimes": 8
+        },
+        {
+          "trackId": 1336634154,
+          "trackName": "SSH Client - Secure ShellFish",
+          "inAppPurchasesTimes": 8
+        }
+      ],
+      "tr": []
+    },
+    "duration": "12.935s",
+    "regionAppCount": {
+      "cn": 10,
+      "us": 11,
+      "in": 11,
+      "tr": 11
+    },
+    "limitCount": 5,
+    "inAppPurchasesScrapeType": "fetch"
+  },
+  {
     "timestamp": 1797811257730,
     "regionAppInfo": {
       "cn": [],
@@ -393,24 +437,6 @@
       "tr": 11
     },
     "limitCount": 2,
-    "inAppPurchasesScrapeType": "fetch"
-  },
-  {
-    "timestamp": 1797239709491,
-    "regionAppInfo": {
-      "cn": [],
-      "us": [],
-      "in": [],
-      "tr": []
-    },
-    "duration": "8.01s",
-    "regionAppCount": {
-      "cn": 10,
-      "us": 11,
-      "in": 11,
-      "tr": 11
-    },
-    "limitCount": 3,
     "inAppPurchasesScrapeType": "fetch"
   }
 ]
