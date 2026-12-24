@@ -1,5 +1,40 @@
 [
   {
+    "timestamp": 1798073986124,
+    "regionAppInfo": {
+      "cn": [
+        {
+          "trackId": 1490607195,
+          "trackName": "AppRaven: 免费应用程序",
+          "inAppPurchasesTimes": 2
+        },
+        {
+          "trackId": 1099850421,
+          "trackName": "Annotable — 终极图片标注工具",
+          "inAppPurchasesTimes": 2
+        }
+      ],
+      "us": [],
+      "in": [
+        {
+          "trackId": 316133247,
+          "trackName": "LDOCE",
+          "inAppPurchasesTimes": 2
+        }
+      ],
+      "tr": []
+    },
+    "duration": "17.295s",
+    "regionAppCount": {
+      "cn": 10,
+      "us": 11,
+      "in": 11,
+      "tr": 11
+    },
+    "limitCount": 4,
+    "inAppPurchasesScrapeType": "playwright"
+  },
+  {
     "timestamp": 1798050169758,
     "regionAppInfo": {
       "cn": [],
@@ -491,24 +526,6 @@
       "tr": 11
     },
     "limitCount": 3,
-    "inAppPurchasesScrapeType": "fetch"
-  },
-  {
-    "timestamp": 1797464299635,
-    "regionAppInfo": {
-      "cn": [],
-      "us": [],
-      "in": [],
-      "tr": []
-    },
-    "duration": "11.682s",
-    "regionAppCount": {
-      "cn": 10,
-      "us": 10,
-      "in": 10,
-      "tr": 11
-    },
-    "limitCount": 2,
     "inAppPurchasesScrapeType": "fetch"
   }
 ]
