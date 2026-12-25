@@ -1,5 +1,23 @@
 [
   {
+    "timestamp": 1798221714965,
+    "regionAppInfo": {
+      "cn": [],
+      "us": [],
+      "in": [],
+      "tr": []
+    },
+    "duration": "15.534s",
+    "regionAppCount": {
+      "cn": 10,
+      "us": 11,
+      "in": 11,
+      "tr": 11
+    },
+    "limitCount": 2,
+    "inAppPurchasesScrapeType": "fetch"
+  },
+  {
     "timestamp": 1798191615232,
     "regionAppInfo": {
       "cn": [],
@@ -472,42 +490,6 @@
       "tr": 11
     },
     "limitCount": 6,
-    "inAppPurchasesScrapeType": "fetch"
-  },
-  {
-    "timestamp": 1797613383280,
-    "regionAppInfo": {
-      "cn": [],
-      "us": [],
-      "in": [],
-      "tr": []
-    },
-    "duration": "7.64s",
-    "regionAppCount": {
-      "cn": 10,
-      "us": 10,
-      "in": 10,
-      "tr": 11
-    },
-    "limitCount": 6,
-    "inAppPurchasesScrapeType": "fetch"
-  },
-  {
-    "timestamp": 1797594264412,
-    "regionAppInfo": {
-      "cn": [],
-      "us": [],
-      "in": [],
-      "tr": []
-    },
-    "duration": "5.745s",
-    "regionAppCount": {
-      "cn": 10,
-      "us": 10,
-      "in": 10,
-      "tr": 11
-    },
-    "limitCount": 5,
     "inAppPurchasesScrapeType": "fetch"
   }
 ]
