@@ -1,5 +1,23 @@
 [
   {
+    "timestamp": 1798830736769,
+    "regionAppInfo": {
+      "cn": [],
+      "us": [],
+      "in": [],
+      "tr": []
+    },
+    "duration": "8.781s",
+    "regionAppCount": {
+      "cn": 10,
+      "us": 11,
+      "in": 11,
+      "tr": 11
+    },
+    "limitCount": 6,
+    "inAppPurchasesScrapeType": "fetch"
+  },
+  {
     "timestamp": 1798799256807,
     "regionAppInfo": {
       "cn": [],
@@ -452,23 +470,5 @@
     },
     "limitCount": 2,
     "inAppPurchasesScrapeType": "playwright"
-  },
-  {
-    "timestamp": 1798221714965,
-    "regionAppInfo": {
-      "cn": [],
-      "us": [],
-      "in": [],
-      "tr": []
-    },
-    "duration": "15.534s",
-    "regionAppCount": {
-      "cn": 10,
-      "us": 11,
-      "in": 11,
-      "tr": 11
-    },
-    "limitCount": 2,
-    "inAppPurchasesScrapeType": "fetch"
   }
 ]
