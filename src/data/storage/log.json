@@ -1,5 +1,40 @@
 [
   {
+    "timestamp": 1798799256807,
+    "regionAppInfo": {
+      "cn": [],
+      "us": [],
+      "in": [
+        {
+          "trackId": 1336634154,
+          "trackName": "SSH Client - Secure ShellFish",
+          "inAppPurchasesTimes": 2
+        }
+      ],
+      "tr": [
+        {
+          "trackId": 1189158497,
+          "trackName": "Photos Measure - Image meter",
+          "inAppPurchasesTimes": 12
+        },
+        {
+          "trackId": 1596063349,
+          "trackName": "Stash - Rule Based Proxy",
+          "inAppPurchasesTimes": 12
+        }
+      ]
+    },
+    "duration": "24.421s",
+    "regionAppCount": {
+      "cn": 10,
+      "us": 11,
+      "in": 11,
+      "tr": 11
+    },
+    "limitCount": 2,
+    "inAppPurchasesScrapeType": "fetch"
+  },
+  {
     "timestamp": 1798767864025,
     "regionAppInfo": {
       "cn": [],
@@ -427,24 +462,6 @@
       "tr": []
     },
     "duration": "15.534s",
-    "regionAppCount": {
-      "cn": 10,
-      "us": 11,
-      "in": 11,
-      "tr": 11
-    },
-    "limitCount": 2,
-    "inAppPurchasesScrapeType": "fetch"
-  },
-  {
-    "timestamp": 1798191615232,
-    "regionAppInfo": {
-      "cn": [],
-      "us": [],
-      "in": [],
-      "tr": []
-    },
-    "duration": "12.361s",
     "regionAppCount": {
       "cn": 10,
       "us": 11,
